@@ -143,7 +143,8 @@
 
 ## User story 6:  Employer - Add Job Offers
 **As an employer, I want to be able to create and post job offers, so that job-seeking candidates can view and apply for them.**
-<p><b>Description</b>: Create a management interface to track activities such as new job postings, new applicants and user profiles:  
+<p><b>Description</b>: Create an interface to let the Employer create new job openings and post them on the portal. The jobs can be viewed by the applicants and can apply for the positions.
+
  </p>
 
 
