@@ -165,10 +165,13 @@
 <b>Story Points: </b> 3 &nbsp; <b>Priority Level: </b> High
 
 ## User story 7: Student/Candidate - Build/Upload Resume
-**As a student/candidate, I want to be able to create or upload my resume to showcase my skills and experience to potential employers.**
+**As a student/candidate, I want to be able to create or upload my resume to showcase my skills and experience to potential employers. **
 <p><b>Description</b>:  
 
 <b>Acceptance Criteria</b>:
+1. An interface should be implemented to upload the resume.
+2. Students should be able to upload resumes in various formats e.g. PDF and JPG format.
+3. After clicking on the upload button, the resume should be uploaded successfully in the database.
 
 <b>Subtasks:</b> 
 1. Design a resume building/uploading feature with fields for personal information, education, work experience, skills, etc.
@@ -177,11 +180,15 @@
 
 <b>Story Points: </b> 3 &nbsp; <b>Priority Level: </b> High
 
-## User story 8: Student/Candidate - Browse and Apply for Job Offers
-**As a student/candidate, I want to be able to search and browse job offers posted by employers, and apply for the ones that match my qualifications and interests.**
+## User story 8: Student/Candidate - Browse and Apply for Job
+**As a student/candidate, I want to be able to search and browse job offers posted by employers, and apply for the ones that match my qualifications and interests. **
 <p><b>Description</b>:   
 
 <b>Acceptance Criteria</b>:
+1. Students should be able to search for and browse different jobs on the website.
+2. After finding the appropriate job, students should be able to apply for that job.
+3. Should allow to apply for Multiple jobs.
+
 
 <b>Subtasks:</b> 
 1. Develop a user-friendly interface for browsing job offers.
@@ -195,10 +202,12 @@
 <p><b>Description</b>:   
 
 <b>Acceptance Criteria</b>:
-
+1. The Tracking system should display the status of the application.
+2. Notify if selected for the interview.
+3. The Tracking system should display updates made by the recruiter on the application. 
 <b>Subtasks:</b> 
 1. Design a dashboard or notification system to display the status of job applications.
-2. Implement a mechanism for employers to update the application status.
+2. Implement a mechanism for employees to update the application status.
 3. Allow students to view the status of their applications.
 
 <b>Story Points: </b> 3 &nbsp; <b>Priority Level: </b> Medium
@@ -208,6 +217,8 @@
 <p><b>Description</b>:  
 
 <b>Acceptance Criteria</b>:
+1. Employers should be able to access the complete profile details of a candidate from the search results.
+2. All the relevant jobs should be fetched from the database.
 
 <b>Subtasks:</b> 
 1. Design a user-friendly interface for browsing candidate profiles.
@@ -217,7 +228,7 @@
 <b>Story Points: </b> 3 &nbsp; <b>Priority Level: </b> Medium
 
 ## User story 11: Select Candidates for Interview
-**As an employer, I want to be able to review the applications received for a job offer and select candidates for interviews.**
+**As an employer, I want to be able to review the applications received for a job offer and select candidates for interviews. **
 <p><b>Description</b>:   
 
 <b>Acceptance Criteria</b>:
