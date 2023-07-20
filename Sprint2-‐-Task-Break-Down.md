@@ -45,12 +45,16 @@
     <td>Kenish, Raviraj, Dvij</td>
   </tr>
   <tr>
-    <td>Task9: Minutes of Meeting Recording</td>
+    <td>Task9: Sprint 3 Planning and Task Assignments</td>
+    <td>Raviraj</td>
+  </tr>
+  <tr>
+    <td>Task10: Minutes of Meeting Recording</td>
     <td>Dvij</td>
   </tr>
   <tr>
-    <td>Task10: Backend and Fronted Integration</td>
-    <td>Raviraj</td>
+    <td>Task11: Backend and Fronted Integration</td>
+    <td>Umang,Urvish,Raviraj</td>
   </tr>
 </table>
 
@@ -59,4 +63,4 @@
 
 
 
-**Note: Though all the tasks are divided in individuals, Everyone is helping each other to accomplish the work. **
+### Note: Though all the tasks are divided in individuals, Everyone is helping each other to accomplish the work.
