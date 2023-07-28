@@ -1,6 +1,6 @@
 ## Minutes of Meeting
 **Meeting:** Career Services Platform Project  
-**Discussion Date:** 23/07/2023  
+**Discussion Date:** 19/07/2023  
 **Time:** 12:00pm - 1:30pm EST  
 **Location:** Library Room
 
