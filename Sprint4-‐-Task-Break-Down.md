@@ -8,7 +8,7 @@
     <th>Responsible Person(s)</th>
   </tr>
   <tr>
-    <td>Test majority of the components</td>
+    <td>Testing majority of the components</td>
     <td>Dvij, Kenish</td>
   </tr>
   <tr>
@@ -22,6 +22,14 @@
   <tr>
     <td>Additional Feature implementation and documentation</td>
     <td>Raviraj</td>
+  </tr>
+  <tr>
+    <td>Bug Reporting and Error Resolution</td>
+    <td>Kenish, Dvij</td>
+  </tr>
+  <tr>
+    <td>Compatibility Testing and build deployment</td>
+    <td>Chetan, Raviraj</td>
   </tr>
 </table>
 
