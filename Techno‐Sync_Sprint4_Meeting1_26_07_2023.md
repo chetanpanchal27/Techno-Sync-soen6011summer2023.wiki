@@ -1,8 +1,8 @@
 # Minutes of Meeting
 
 **Meeting:** Career Services Platform Project  
-**Discussion Date:** 26/08/2023  
-**Time:** 9:00pm - 9:30pm EST  
+**Discussion Date:** 31/07/2023  
+**Time:** 7:00pm - 7:30pm EST  
 **Location:** Google Meet
 
 **Attendees:**
