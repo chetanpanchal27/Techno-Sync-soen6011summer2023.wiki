@@ -195,7 +195,7 @@
 2. Implement a search functionality to allow students to filter job offers based on criteria such as title, location, or industry.
 3. Create an application mechanism for students to apply for job offers.
 
-<b>Story Points: </b> 2 &nbsp; <b>Priority Level: </b> High <b>Risk: </b> Medium
+<b>Story Points: </b> 4 &nbsp; <b>Priority Level: </b> High <b>Risk: </b> Medium
 
 ## User story 9: Student/Candidate - Track Applications
 **As a student/candidate, I want to be able to track the status of my job applications, so that I can stay updated on the progress.**
@@ -225,7 +225,7 @@
 2. Implement a search functionality to allow employers to filter candidates based on criteria such as skills, experience, or location.
 3. Fetch and display candidate profiles from the database.
 
-<b>Story Points: </b> 3 &nbsp; <b>Priority Level: </b> Medium <b>Risk: </b> Medium
+<b>Story Points: </b> 4 &nbsp; <b>Priority Level: </b> Medium <b>Risk: </b> Medium
 
 ## User story 11: Select Candidates for Interview
 **As an employer, I want to be able to review the applications received for a job offer and select candidates for interviews. **
@@ -238,5 +238,5 @@
 2. Develop a user interface for reviewing candidate applications.
 3. Implement a selection mechanism for shortlisting candidates for interviews.
 
-<b>Story Points: </b> 3 &nbsp; <b>Priority Level: </b> Medium <b>Risk: </b> High
+<b>Story Points: </b> 4 &nbsp; <b>Priority Level: </b> Medium <b>Risk: </b> High
 
